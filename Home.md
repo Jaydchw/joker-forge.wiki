@@ -9,3 +9,10 @@ The goal isn't the most polished generated code, but rather a functional and fle
 ## Notes
 
 This is a solo-developer project, in its current state expect rough edges and bugs. If you have found any issues, rather with the generated code or the user interface, or just have any suggestions, please feel free to open an issue on the [GitHub Repository](https://github.com/Jayd-H/joker-forge/issues).
+
+## Want to Submit Placeholder Art?
+
+Add it as an [issue](https://github.com/Jayd-H/joker-forge/issues), upload your placeholder joker image (71x95 or 142x190) and tell me who you want to be credited as. 
+
+**A Selection of Placeholders Currently in Joker Forge**
+![image](https://github.com/user-attachments/assets/94067257-3dff-4e23-8c93-8b436d85da1e)
